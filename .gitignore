@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+turntable_out/
+renders/
+.DS_Store
